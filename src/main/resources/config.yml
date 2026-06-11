@@ -1,0 +1,28 @@
+bale:
+  token: "TOKEN_HERE"
+  group-id: "GROUP_ID_HERE"
+  api-base: "https://tapi.bale.ai"
+  poll-interval: 3
+  timeout: 30
+
+bridge:
+  minecraft-to-bale: true
+  bale-to-minecraft: false     # OFF THIS AND NEVER TURN IT TO TRUE !!!!!!!!!!!
+  join-leave-events: true
+  death-events: true
+  advancement-events: false    # OFF THIS AND NEVER TURN IT TO TRUE !!!!!!!!!!!
+  command-events: false        # OFF THIS AND NEVER TURN IT TO TRUE !!!!!!!!!!!
+
+formatting:
+  minecraft-chat-format: "Bale : %player%: %message%"
+  bale-chat-format: "MC : %player%: %message%"
+  join-format: "+ %player% joined the game"
+  leave-format: "- %player% left the game"
+
+filters:
+  ignored-players: []
+  banned-words: []
+
+rate-limiter:
+  messages-per-minute: 20
+  burst: 5

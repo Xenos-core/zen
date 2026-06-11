@@ -1,0 +1,22 @@
+name: Zen
+version: '1.0.3'
+main: com.macronis.zen.ZenBaleBridge
+author: Macronis
+api-version: '1.21'
+description: Two-way chat bridge between Minecraft and Bale messenger
+commands:
+  zen:
+    description: Zen main command
+    usage: /zen <reload|status|info>
+    permission: zen.admin
+  bale:
+    description: Send message to Bale group
+    usage: /bale <message>
+    permission: zen.bale
+permissions:
+  zen.admin:
+    description: Admin access
+    default: op
+  zen.bale:
+    description: Allow sending messages to Bale
+    default: true

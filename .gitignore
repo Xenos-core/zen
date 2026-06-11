@@ -1,0 +1,67 @@
+Here is a complete and clean `.gitignore` tailored specifically for your Java/Maven Minecraft plugin project. 
+
+It ignores build outputs, the generated shade plugin POM, IDE configurations (IntelliJ, VS Code, Eclipse), and OS junk files.
+
+```gitignore
+# ========================
+# Maven Build Output
+# ========================
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Maven Shade Plugin generated files
+dependency-reduced-pom.xml
+
+# ========================
+# IntelliJ IDEA
+# ========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ========================
+# Visual Studio Code
+# ========================
+.vscode/
+*.code-workspace
+
+# ========================
+# Eclipse
+# ========================
+.settings/
+.project
+.classpath
+.metadata/
+
+# ========================
+# OS Generated Files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ========================
+# Logs
+# ========================
+*.log
+
+# ========================
+# Other
+# ========================
+*.bak
+*.swp
+*~.nib
+local.properties
+```
+
+### Where to put this:
+Save this as a file named exactly `.gitignore` in your root project folder (the same directory where your `pom.xml` is located).
